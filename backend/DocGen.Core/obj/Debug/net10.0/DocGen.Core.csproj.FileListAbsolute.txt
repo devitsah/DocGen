@@ -1,0 +1,11 @@
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\bin\Debug\net10.0\DocGen.Core.deps.json
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\bin\Debug\net10.0\DocGen.Core.dll
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\bin\Debug\net10.0\DocGen.Core.pdb
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\DocGen.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\DocGen.Core.AssemblyInfoInputs.cache
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\DocGen.Core.AssemblyInfo.cs
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\DocGen.Core.csproj.CoreCompileInputs.cache
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\DocGen.Core.dll
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\refint\DocGen.Core.dll
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\DocGen.Core.pdb
+C:\Users\dsah\Desktop\.Net_Developer\DocGen\backend\DocGen.Core\obj\Debug\net10.0\ref\DocGen.Core.dll

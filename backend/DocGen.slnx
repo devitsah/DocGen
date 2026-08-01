@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DocGen.API/DocGen.API.csproj" />
+  <Project Path="DocGen.Core/DocGen.Core.csproj" />
+  <Project Path="DocGen.Infrastructure/DocGen.Infrastructure.csproj" />
+  <Project Path="DocGen.Tests/DocGen.Tests.csproj" />
+</Solution>
